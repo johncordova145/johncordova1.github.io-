@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Personal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p></p>
+<div class="contenedor1">
+
+<!-- HEADER -->
+<header>
+<h1>John Cordova Palomino</h1>
+<p>Estudiante de Ingeniería de Sistemas - Universidad Tecnológica de los Andes</p>
+</header>
+
+<!-- NAV -->
+<nav>
+<ul>
+<li><a href="miniproyecto.html">Inicio</a></li>
+<li><a href="biografia.html">Biografía</a></li>
+<li><a href="familia.html">Familia</a></li>
+<li><a href="estudios.html">Estudios</a></li>
+<li><a href="curso.html">Curso</a></li>
+<li><a href="album.html">Álbum</a></li>
+<li><a href="descargas.html">Descargas</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+
+<!-- CONTENIDO -->
+<div class="contenido-central">
+
+<section>
+<h2>Información principal</h2>
+
+<article>
+<h3>Datos personales</h3>
+<p>Nombre: John Cordova Palomino</p>
+<p>Edad: 18 años</p>
+</article>
+
+<article>
+<h3>Datos institucionales</h3>
+<p>Universidad Tecnológica de los Andes</p>
+<p>Escuela Profesional de Ingeniería de Sistemas e Informática</p>
+</article>
+
+<article>
+<h3>Descripción</h3>
+<p>Estudiante interesado en el desarrollo web y programación, con conocimientos en HTML y CSS.</p>
+</article>
+
+</section>
+
+<!-- ASIDE (BUSCADOR) -->
+<aside>
+<h3>Información adicional</h3>
+
+<div class="buscador">
+<h4>Buscar contenido</h4>
+<input type="text" id="busqueda" placeholder="Escribe aquí...">
+<button onclick="buscar()">Buscar</button>
+</div>
+
+<p><strong>Correo:</strong> johncordova145@gmail.com</p>
+
+</aside>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>Universidad Tecnológica de los Andes</p>
+<p>Escuela Profesional de Ingeniería de Sistemas</p>
+<p>&copy; 2026 - Programación Web</p>
+</footer>
+<a href="index.html" class="caja">← Volver</a>
+</div>
+
+<script>
+function buscar() {
+    let texto = document.getElementById("busqueda").value.toLowerCase();
+
+    if(texto.includes("biografia")){
+        window.location.href = "biografia.html";
+    } else if(texto.includes("familia")){
+        window.location.href = "familia.html";
+    } else if(texto.includes("estudios")){
+        window.location.href = "estudios.html";
+    } else if(texto.includes("curso")){
+        window.location.href = "curso.html";
+    } else {
+        alert("No se encontró el contenido");
+    }
+}
+</script>
+
+</body>
+</html>
